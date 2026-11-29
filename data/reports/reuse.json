@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T06:09:19Z",
+  "generated_at": "2026-11-29T07:05:28Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "46232157012",
+    "workflow_run_id": "46236346346",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "reuse",
     "json_report_path": "reporting/reuse-report.json",
-    "commit": "eb0efcc149e2d9b31c1b09765d08185d750fcc20",
+    "commit": "7a284f5fc1e89cdcb1682d49e9264b97a7948caf",
     "path": "reporting/reuse-report.json",
     "report_path": "reporting/reuse-report.json"
   },
@@ -240,7 +240,7 @@
       "repo": "devbase-check",
       "url": "https://github.com/diggsweden/devbase-check",
       "default_branch": "main",
-      "pushed_at": "2026-11-29T00:36:34Z",
+      "pushed_at": "2026-11-29T06:09:06Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -304,7 +304,7 @@
       "repo": "digg-scorecard-monitor",
       "url": "https://github.com/diggsweden/digg-scorecard-monitor",
       "default_branch": "main",
-      "pushed_at": "2026-11-29T05:06:52Z",
+      "pushed_at": "2026-11-29T06:11:02Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": false,
@@ -722,7 +722,7 @@
       "repo": "opensource-docs",
       "url": "https://github.com/diggsweden/opensource-docs",
       "default_branch": "main",
-      "pushed_at": "2026-11-29T05:31:13Z",
+      "pushed_at": "2026-11-29T06:37:12Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -781,7 +781,7 @@
       "repo": "rest-api-profil-lint-processor",
       "url": "https://github.com/diggsweden/rest-api-profil-lint-processor",
       "default_branch": "main",
-      "pushed_at": "2026-11-29T01:05:36Z",
+      "pushed_at": "2026-11-29T06:27:38Z",
       "github_license": "EUPL-1.2",
       "license_file_present": true,
       "licenses_dir_present": true,
@@ -1470,7 +1470,7 @@
       "repo": "wallet-r2ps",
       "url": "https://github.com/diggsweden/wallet-r2ps",
       "default_branch": "main",
-      "pushed_at": "2026-11-29T01:51:48Z",
+      "pushed_at": "2026-11-29T06:17:16Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -1614,5 +1614,5 @@
       "publiccode_license": null
     }
   ],
-  "imported_at": "2026-11-29T06:37:00Z"
+  "imported_at": "2026-11-29T07:30:40Z"
 }
