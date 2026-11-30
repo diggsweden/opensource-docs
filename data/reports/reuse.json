@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:05:32Z",
+  "generated_at": "2026-11-30T20:06:02Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "46491237676",
+    "workflow_run_id": "46502265354",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "reuse",
     "json_report_path": "reporting/reuse-report.json",
-    "commit": "1d85c6ef0ca4477a948976644da18fc5ef05ecaf",
+    "commit": "c4eedd8381b0065ee43b98366102c673a7e8984a",
     "path": "reporting/reuse-report.json",
     "report_path": "reporting/reuse-report.json"
   },
@@ -304,7 +304,7 @@
       "repo": "digg-scorecard-monitor",
       "url": "https://github.com/diggsweden/digg-scorecard-monitor",
       "default_branch": "main",
-      "pushed_at": "2026-11-30T18:10:23Z",
+      "pushed_at": "2026-11-30T19:07:30Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": false,
@@ -416,7 +416,7 @@
       "repo": "forge-ci",
       "url": "https://github.com/diggsweden/forge-ci",
       "default_branch": "main",
-      "pushed_at": "2026-11-30T17:40:43Z",
+      "pushed_at": "2026-11-30T19:23:01Z",
       "github_license": null,
       "license_file_present": true,
       "licenses_dir_present": true,
@@ -450,7 +450,7 @@
       "repo": "forge-ci-blackbox-tests",
       "url": "https://github.com/diggsweden/forge-ci-blackbox-tests",
       "default_branch": "main",
-      "pushed_at": "2026-11-24T20:06:49Z",
+      "pushed_at": "2026-11-30T19:22:06Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -595,7 +595,7 @@
       "repo": "mla",
       "url": "https://github.com/diggsweden/mla",
       "default_branch": "main",
-      "pushed_at": "2026-11-30T16:26:02Z",
+      "pushed_at": "2026-11-30T19:41:12Z",
       "github_license": "EUPL-1.2",
       "license_file_present": true,
       "licenses_dir_present": true,
@@ -723,7 +723,7 @@
       "repo": "opensource-docs",
       "url": "https://github.com/diggsweden/opensource-docs",
       "default_branch": "main",
-      "pushed_at": "2026-11-30T18:33:31Z",
+      "pushed_at": "2026-11-30T19:30:54Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -1372,7 +1372,7 @@
       "repo": "wallet-ecosystem",
       "url": "https://github.com/diggsweden/wallet-ecosystem",
       "default_branch": "main",
-      "pushed_at": "2026-11-30T16:55:40Z",
+      "pushed_at": "2026-11-30T19:34:28Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -1615,5 +1615,5 @@
       "publiccode_license": null
     }
   ],
-  "imported_at": "2026-11-30T19:30:41Z"
+  "imported_at": "2026-11-30T20:30:40Z"
 }
