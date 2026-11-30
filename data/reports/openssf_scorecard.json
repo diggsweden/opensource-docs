@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T11:06:02Z",
+  "generated_at": "2026-11-30T12:08:14Z",
   "latest_scorecard_at": "2026-11-30T10:58:55Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "46405993506",
+    "workflow_run_id": "46415590032",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
     "markdown_report_path": "reporting/openssf-scorecard-report.md",
     "json_report_path": "reporting/openssf-scorecard-report.json",
-    "commit": "80bfb5ff727fd2f7d9efcc3998d40e9dc9642889",
+    "commit": "0a2d31301968daa03aff23552eb9f61cc7de38da",
     "path": "reporting/openssf-scorecard-report.json",
     "report_path": "reporting/openssf-scorecard-report.json"
   },
@@ -1166,5 +1166,5 @@
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-verifier-test-web/commit/db858e7997ebde23d452826858242b9bbcf79f2c"
     }
   ],
-  "imported_at": "2026-11-30T11:30:43Z"
+  "imported_at": "2026-11-30T12:35:14Z"
 }
