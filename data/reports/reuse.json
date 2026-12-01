@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T12:10:59Z",
+  "generated_at": "2026-12-01T13:08:52Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "46643457896",
+    "workflow_run_id": "46653185463",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "reuse",
     "json_report_path": "reporting/reuse-report.json",
-    "commit": "8e6d6d104e4c0ab63d01740e7459d3adbfa8449e",
+    "commit": "35795f6f694dc7f92d75335d194c45778ccfe1ef",
     "path": "reporting/reuse-report.json",
     "report_path": "reporting/reuse-report.json"
   },
@@ -304,7 +304,7 @@
       "repo": "digg-scorecard-monitor",
       "url": "https://github.com/diggsweden/digg-scorecard-monitor",
       "default_branch": "main",
-      "pushed_at": "2026-12-01T11:10:33Z",
+      "pushed_at": "2026-12-01T12:12:54Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": false,
@@ -416,7 +416,7 @@
       "repo": "forge-ci",
       "url": "https://github.com/diggsweden/forge-ci",
       "default_branch": "main",
-      "pushed_at": "2026-12-01T12:03:41Z",
+      "pushed_at": "2026-12-01T12:56:05Z",
       "github_license": null,
       "license_file_present": true,
       "licenses_dir_present": true,
@@ -723,7 +723,7 @@
       "repo": "opensource-docs",
       "url": "https://github.com/diggsweden/opensource-docs",
       "default_branch": "main",
-      "pushed_at": "2026-12-01T11:33:38Z",
+      "pushed_at": "2026-12-01T12:43:07Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -1138,7 +1138,7 @@
       "repo": "wallet-app-android",
       "url": "https://github.com/diggsweden/wallet-app-android",
       "default_branch": "main",
-      "pushed_at": "2026-12-01T10:23:52Z",
+      "pushed_at": "2026-12-01T12:54:14Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -1171,7 +1171,7 @@
       "repo": "wallet-app-ios",
       "url": "https://github.com/diggsweden/wallet-app-ios",
       "default_branch": "main",
-      "pushed_at": "2026-12-01T11:39:50Z",
+      "pushed_at": "2026-12-01T13:01:24Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -1271,7 +1271,7 @@
       "repo": "wallet-client-gateway",
       "url": "https://github.com/diggsweden/wallet-client-gateway",
       "default_branch": "main",
-      "pushed_at": "2026-12-01T11:41:33Z",
+      "pushed_at": "2026-12-01T12:44:36Z",
       "github_license": "EUPL-1.2",
       "license_file_present": true,
       "licenses_dir_present": true,
@@ -1615,5 +1615,5 @@
       "publiccode_license": null
     }
   ],
-  "imported_at": "2026-12-01T12:42:54Z"
+  "imported_at": "2026-12-01T13:35:51Z"
 }
