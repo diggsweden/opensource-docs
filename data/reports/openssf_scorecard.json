@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T15:07:14Z",
-  "latest_scorecard_at": "2026-12-02T13:59:55Z",
+  "generated_at": "2026-12-02T16:07:56Z",
+  "latest_scorecard_at": "2026-12-02T15:29:48Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "46910493550",
+    "workflow_run_id": "46922596354",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
     "markdown_report_path": "reporting/openssf-scorecard-report.md",
     "json_report_path": "reporting/openssf-scorecard-report.json",
-    "commit": "dce0c1e7ef7a2b9b01313630f2fafcd6abae51f9",
+    "commit": "83fc2ca50f9085d676e960cdc06fabea0dac5828",
     "path": "reporting/openssf-scorecard-report.json",
     "report_path": "reporting/openssf-scorecard-report.json"
   },
@@ -811,20 +811,20 @@
       "org": "diggsweden",
       "repo": "wallet-app-ios",
       "url": "https://github.com/diggsweden/wallet-app-ios",
-      "score": 7.2,
+      "score": 7.3,
       "score_status": "available",
       "workflow_status": "approved",
       "status": "available",
-      "date": "2026-12-02T13:59:55Z",
-      "commit": "47caddeebc0a7f610e8169c8b649a3e348377374",
-      "commit_short": "47cadde",
-      "commit_url": "https://github.com/diggsweden/wallet-app-ios/commit/47caddeebc0a7f610e8169c8b649a3e348377374",
+      "date": "2026-12-02T15:29:48Z",
+      "commit": "95bc97adc072a8d3711d924f74102d78403ec32c",
+      "commit_short": "95bc97a",
+      "commit_url": "https://github.com/diggsweden/wallet-app-ios/commit/95bc97adc072a8d3711d924f74102d78403ec32c",
       "previous_score": 7.2,
       "previous_date": "2026-11-02T14:03:51Z",
       "previous_commit": "e2e131eaf607ac650486241c6b77e66cafb53e01",
-      "delta": 0,
-      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-app-ios/compare/e2e131eaf607ac650486241c6b77e66cafb53e01/47caddeebc0a7f610e8169c8b649a3e348377374",
-      "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-app-ios/commit/47caddeebc0a7f610e8169c8b649a3e348377374"
+      "delta": 0.1,
+      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-app-ios/compare/e2e131eaf607ac650486241c6b77e66cafb53e01/95bc97adc072a8d3711d924f74102d78403ec32c",
+      "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-app-ios/commit/95bc97adc072a8d3711d924f74102d78403ec32c"
     },
     {
       "name": "diggsweden/wallet-attestation-issuer",
@@ -1166,5 +1166,5 @@
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-verifier-test-web/commit/db858e7997ebde23d452826858242b9bbcf79f2c"
     }
   ],
-  "imported_at": "2026-12-02T15:34:20Z"
+  "imported_at": "2026-12-02T16:36:39Z"
 }
