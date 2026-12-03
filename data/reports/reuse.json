@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T11:07:49Z",
+  "generated_at": "2026-12-03T12:10:37Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "47092740830",
+    "workflow_run_id": "47102927450",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "reuse",
     "json_report_path": "reporting/reuse-report.json",
-    "commit": "c10f33a996239b03b1b1e44eafdc21358617d6d5",
+    "commit": "71ee4a90d7de34df1afcd2750600a2014cecac3e",
     "path": "reporting/reuse-report.json",
     "report_path": "reporting/reuse-report.json"
   },
@@ -304,7 +304,7 @@
       "repo": "digg-scorecard-monitor",
       "url": "https://github.com/diggsweden/digg-scorecard-monitor",
       "default_branch": "main",
-      "pushed_at": "2026-12-03T10:09:03Z",
+      "pushed_at": "2026-12-03T11:09:57Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": false,
@@ -723,7 +723,7 @@
       "repo": "opensource-docs",
       "url": "https://github.com/diggsweden/opensource-docs",
       "default_branch": "main",
-      "pushed_at": "2026-12-03T10:36:00Z",
+      "pushed_at": "2026-12-03T11:35:09Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -1372,7 +1372,7 @@
       "repo": "wallet-ecosystem",
       "url": "https://github.com/diggsweden/wallet-ecosystem",
       "default_branch": "main",
-      "pushed_at": "2026-12-02T16:37:07Z",
+      "pushed_at": "2026-12-03T12:07:48Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -1615,5 +1615,5 @@
       "publiccode_license": null
     }
   ],
-  "imported_at": "2026-12-03T11:34:54Z"
+  "imported_at": "2026-12-03T12:43:34Z"
 }
