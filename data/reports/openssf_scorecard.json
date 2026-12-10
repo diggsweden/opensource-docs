@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T20:06:28Z",
+  "generated_at": "2026-12-10T03:08:32Z",
   "latest_scorecard_at": "2026-12-09T12:38:07Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "48393632434",
+    "workflow_run_id": "48461937250",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
     "markdown_report_path": "reporting/openssf-scorecard-report.md",
     "json_report_path": "reporting/openssf-scorecard-report.json",
-    "commit": "0451da205c3eea517ddd478299aae610da4c3a8b",
+    "commit": "c55f443de961f4edb93823281177742dfccb6cb8",
     "path": "reporting/openssf-scorecard-report.json",
     "report_path": "reporting/openssf-scorecard-report.json"
   },
@@ -19,8 +19,8 @@
     "total_repositories": 53,
     "repositories_with_score": 28,
     "repositories_without_score": 25,
-    "repositories_with_approved_workflow": 19,
-    "repositories_without_approved_workflow": 26,
+    "repositories_with_approved_workflow": 18,
+    "repositories_without_approved_workflow": 27,
     "repositories_with_unknown_workflow": 8,
     "average_score": 7.2,
     "lowest_score": 5.8,
@@ -771,7 +771,7 @@
       "url": "https://github.com/diggsweden/wallet-account",
       "score": 8.1,
       "score_status": "available",
-      "workflow_status": "approved",
+      "workflow_status": "missing_approved_workflow",
       "status": "available",
       "date": "2026-12-09T02:43:38Z",
       "commit": "7579455b8c544f4b21f37585560b9bf9ed138002",
@@ -1166,5 +1166,5 @@
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-verifier-test-web/commit/db858e7997ebde23d452826858242b9bbcf79f2c"
     }
   ],
-  "imported_at": "2026-12-09T20:31:54Z"
+  "imported_at": "2026-12-10T03:37:38Z"
 }
