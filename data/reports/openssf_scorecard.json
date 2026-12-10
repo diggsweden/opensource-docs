@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T12:09:57Z",
+  "generated_at": "2026-12-10T13:07:04Z",
   "latest_scorecard_at": "2026-12-09T12:38:07Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "48542592621",
+    "workflow_run_id": "48552601911",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
     "markdown_report_path": "reporting/openssf-scorecard-report.md",
     "json_report_path": "reporting/openssf-scorecard-report.json",
-    "commit": "b39610c07fa69abb277fbe6c57a8640d2fd2f472",
+    "commit": "7f09fcbebebdbecf1535e1eeda4494e1d4aba53f",
     "path": "reporting/openssf-scorecard-report.json",
     "report_path": "reporting/openssf-scorecard-report.json"
   },
@@ -19,8 +19,8 @@
     "total_repositories": 53,
     "repositories_with_score": 28,
     "repositories_without_score": 25,
-    "repositories_with_approved_workflow": 11,
-    "repositories_without_approved_workflow": 34,
+    "repositories_with_approved_workflow": 8,
+    "repositories_without_approved_workflow": 37,
     "repositories_with_unknown_workflow": 8,
     "average_score": 7.2,
     "lowest_score": 5.8,
@@ -510,7 +510,7 @@
       "url": "https://github.com/diggsweden/open-source-project-template",
       "score": 6.4,
       "score_status": "available",
-      "workflow_status": "approved",
+      "workflow_status": "missing_approved_workflow",
       "status": "available",
       "date": "2026-12-09T02:21:43Z",
       "commit": "27e2ed2c3d1794e84fbc9cc4c67474c61b2a144a",
@@ -876,7 +876,7 @@
       "url": "https://github.com/diggsweden/wallet-auth",
       "score": 5.8,
       "score_status": "available",
-      "workflow_status": "approved",
+      "workflow_status": "missing_approved_workflow",
       "status": "available",
       "date": "2026-12-09T02:22:34Z",
       "commit": "401771cba27b70cb24bb71cc888f6383659e3ec5",
@@ -1003,7 +1003,7 @@
       "url": "https://github.com/diggsweden/wallet-keycloak",
       "score": 6.7,
       "score_status": "available",
-      "workflow_status": "approved",
+      "workflow_status": "missing_approved_workflow",
       "status": "available",
       "date": "2026-12-09T02:44:26Z",
       "commit": "c98ae04a205247d1bbe2d8e573fc5ebf380818a6",
@@ -1166,5 +1166,5 @@
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-verifier-test-web/commit/db858e7997ebde23d452826858242b9bbcf79f2c"
     }
   ],
-  "imported_at": "2026-12-10T12:40:30Z"
+  "imported_at": "2026-12-10T13:33:45Z"
 }
