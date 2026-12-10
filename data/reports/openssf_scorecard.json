@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T18:07:09Z",
+  "generated_at": "2026-12-10T19:06:13Z",
   "latest_scorecard_at": "2026-12-10T15:45:39Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "48612166126",
+    "workflow_run_id": "48623936414",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
     "markdown_report_path": "reporting/openssf-scorecard-report.md",
     "json_report_path": "reporting/openssf-scorecard-report.json",
-    "commit": "b70d68c47a1b2fc1c64eca0f72d6747116131b2a",
+    "commit": "b30489b2a3f03d8a60ab1d2ab56eb84d1dc5763f",
     "path": "reporting/openssf-scorecard-report.json",
     "report_path": "reporting/openssf-scorecard-report.json"
   },
@@ -19,8 +19,8 @@
     "total_repositories": 53,
     "repositories_with_score": 28,
     "repositories_without_score": 25,
-    "repositories_with_approved_workflow": 4,
-    "repositories_without_approved_workflow": 41,
+    "repositories_with_approved_workflow": 2,
+    "repositories_without_approved_workflow": 43,
     "repositories_with_unknown_workflow": 8,
     "average_score": 7.2,
     "lowest_score": 5.8,
@@ -574,7 +574,7 @@
       "url": "https://github.com/diggsweden/rest-api-profil-lint-processor",
       "score": 8.1,
       "score_status": "available",
-      "workflow_status": "approved",
+      "workflow_status": "missing_approved_workflow",
       "status": "available",
       "date": "2026-12-09T02:44:49Z",
       "commit": "c32f1866495fd5c115db6072ceeb435e025b93ed",
@@ -792,7 +792,7 @@
       "url": "https://github.com/diggsweden/wallet-app-android",
       "score": 8.3,
       "score_status": "available",
-      "workflow_status": "approved",
+      "workflow_status": "missing_approved_workflow",
       "status": "available",
       "date": "2026-12-09T02:05:51Z",
       "commit": "e8138c494a2e503c5ab5a9f596dfbad23059c5a5",
@@ -1166,5 +1166,5 @@
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-verifier-test-web/commit/db858e7997ebde23d452826858242b9bbcf79f2c"
     }
   ],
-  "imported_at": "2026-12-10T18:37:00Z"
+  "imported_at": "2026-12-10T19:30:53Z"
 }
