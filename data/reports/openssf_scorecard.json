@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T14:07:00Z",
+  "generated_at": "2026-12-11T15:06:11Z",
   "latest_scorecard_at": "2026-12-11T13:09:37Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "48798772980",
+    "workflow_run_id": "48809556743",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
     "markdown_report_path": "reporting/openssf-scorecard-report.md",
     "json_report_path": "reporting/openssf-scorecard-report.json",
-    "commit": "65601c5ea2dca1b536c8ce0ecdff598809fd260d",
+    "commit": "44d2d96ef42e72498f23d3183a880f2f18529198",
     "path": "reporting/openssf-scorecard-report.json",
     "report_path": "reporting/openssf-scorecard-report.json"
   },
   "summary": {
-    "total_repositories": 53,
+    "total_repositories": 54,
     "repositories_with_score": 28,
-    "repositories_without_score": 25,
+    "repositories_without_score": 26,
     "repositories_with_approved_workflow": 2,
-    "repositories_without_approved_workflow": 43,
+    "repositories_without_approved_workflow": 44,
     "repositories_with_unknown_workflow": 8,
     "average_score": 7.2,
     "lowest_score": 5.8,
@@ -443,6 +443,28 @@
       "org": "diggsweden",
       "repo": "nono-wrapper",
       "url": "https://github.com/diggsweden/nono-wrapper",
+      "score": null,
+      "score_status": "missing_scorecard_data",
+      "workflow_status": "missing_approved_workflow",
+      "status": "missing_scorecard_data",
+      "reason": "approved_scorecard_workflow_missing",
+      "date": null,
+      "commit": null,
+      "commit_short": null,
+      "commit_url": null,
+      "previous_score": null,
+      "previous_date": null,
+      "previous_commit": null,
+      "delta": null,
+      "details_url": null,
+      "report_url": null
+    },
+    {
+      "name": "diggsweden/nordisk-fortroendemodell",
+      "platform": "github.com",
+      "org": "diggsweden",
+      "repo": "nordisk-fortroendemodell",
+      "url": "https://github.com/diggsweden/nordisk-fortroendemodell",
       "score": null,
       "score_status": "missing_scorecard_data",
       "workflow_status": "missing_approved_workflow",
@@ -1166,5 +1188,5 @@
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-verifier-test-web/commit/db858e7997ebde23d452826858242b9bbcf79f2c"
     }
   ],
-  "imported_at": "2026-12-11T14:33:40Z"
+  "imported_at": "2026-12-11T15:32:45Z"
 }
