@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T10:07:50Z",
+  "generated_at": "2026-12-11T11:07:34Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "48760344244",
+    "workflow_run_id": "48769818819",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "sca_renovate",
     "json_report_path": "reporting/sca-renovate-report.json",
@@ -13,7 +13,7 @@
       "local>diggsweden/.github:renovate-base",
       "github>diggsweden/.github//renovate-base.json"
     ],
-    "commit": "29292adecfe0772bf97dab1e9d73e681ada5983e",
+    "commit": "1962883202e81de9c5d65a0d497c45aae5fb22bf",
     "path": "reporting/sca-renovate-report.json",
     "report_path": "reporting/sca-renovate-report.json"
   },
@@ -228,7 +228,7 @@
       "repo": "digg-scorecard-monitor",
       "url": "https://github.com/diggsweden/digg-scorecard-monitor",
       "default_branch": "main",
-      "pushed_at": "2026-12-11T09:09:48Z",
+      "pushed_at": "2026-12-11T10:08:57Z",
       "renovate_config_present": true,
       "renovate_config_status": "present",
       "renovate_config_path": "renovate.json",
@@ -310,7 +310,7 @@
       "repo": "forge-ci",
       "url": "https://github.com/diggsweden/forge-ci",
       "default_branch": "main",
-      "pushed_at": "2026-12-09T20:58:11Z",
+      "pushed_at": "2026-12-11T10:47:27Z",
       "renovate_config_present": true,
       "renovate_config_status": "present",
       "renovate_config_path": "renovate.json",
@@ -519,7 +519,7 @@
       "repo": "opensource-docs",
       "url": "https://github.com/diggsweden/opensource-docs",
       "default_branch": "main",
-      "pushed_at": "2026-12-11T09:34:37Z",
+      "pushed_at": "2026-12-11T10:33:03Z",
       "renovate_config_present": false,
       "renovate_config_status": "missing",
       "renovate_config_path": null,
@@ -708,7 +708,7 @@
       "repo": "sib-context-org-access",
       "url": "https://github.com/diggsweden/sib-context-org-access",
       "default_branch": "main",
-      "pushed_at": "2026-12-03T10:58:16Z",
+      "pushed_at": "2026-12-11T10:17:00Z",
       "renovate_config_present": false,
       "renovate_config_status": "missing",
       "renovate_config_path": null,
@@ -728,7 +728,7 @@
       "repo": "sib-federation-framework",
       "url": "https://github.com/diggsweden/sib-federation-framework",
       "default_branch": "main",
-      "pushed_at": "2026-09-04T07:41:29Z",
+      "pushed_at": "2026-12-11T10:11:50Z",
       "renovate_config_present": false,
       "renovate_config_status": "missing",
       "renovate_config_path": null,
@@ -905,7 +905,7 @@
       "repo": "wallet-client-gateway",
       "url": "https://github.com/diggsweden/wallet-client-gateway",
       "default_branch": "main",
-      "pushed_at": "2026-12-10T20:27:24Z",
+      "pushed_at": "2026-12-11T10:52:55Z",
       "renovate_config_present": true,
       "renovate_config_status": "present",
       "renovate_config_path": "renovate.json",
@@ -1146,5 +1146,5 @@
       "renovate_dashboard_url": "https://github.com/diggsweden/wallet-verifier-test-web/issues/28"
     }
   ],
-  "imported_at": "2026-12-11T10:32:50Z"
+  "imported_at": "2026-12-11T11:31:19Z"
 }
