@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T16:06:23Z",
+  "generated_at": "2026-12-12T17:05:27Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "48995383064",
+    "workflow_run_id": "49001478814",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "reuse",
     "json_report_path": "reporting/reuse-report.json",
-    "commit": "12846f837c48a0bd51fd98763ec20e8a37907055",
+    "commit": "853950353ef53fb154fca881e8ada5f936dc67db",
     "path": "reporting/reuse-report.json",
     "report_path": "reporting/reuse-report.json"
   },
@@ -273,7 +273,7 @@
       "repo": "digg-scorecard-monitor",
       "url": "https://github.com/diggsweden/digg-scorecard-monitor",
       "default_branch": "main",
-      "pushed_at": "2026-12-12T15:06:55Z",
+      "pushed_at": "2026-12-12T16:08:04Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": false,
@@ -720,7 +720,7 @@
       "repo": "opensource-docs",
       "url": "https://github.com/diggsweden/opensource-docs",
       "default_branch": "main",
-      "pushed_at": "2026-12-12T15:31:06Z",
+      "pushed_at": "2026-12-12T16:32:03Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -1582,5 +1582,5 @@
       "publiccode_license": null
     }
   ],
-  "imported_at": "2026-12-12T16:31:47Z"
+  "imported_at": "2026-12-12T17:30:52Z"
 }
