@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T10:05:45Z",
+  "generated_at": "2026-12-16T11:05:29Z",
   "latest_scorecard_at": "2026-12-16T02:47:39Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "49770856614",
+    "workflow_run_id": "49781706376",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
     "markdown_report_path": "reporting/openssf-scorecard-report.md",
     "json_report_path": "reporting/openssf-scorecard-report.json",
-    "commit": "a4ea77f5cc2867dcc5b47449fa58320db6df50a6",
+    "commit": "58e8a57c1c2d89b6376eec071362dc05770a37cd",
     "path": "reporting/openssf-scorecard-report.json",
     "report_path": "reporting/openssf-scorecard-report.json"
   },
@@ -460,11 +460,11 @@
       "report_url": null
     },
     {
-      "name": "diggsweden/nordisk-fortroendemodell",
+      "name": "diggsweden/nordisk-fortroendemodell-ledarkompassen",
       "platform": "github.com",
       "org": "diggsweden",
-      "repo": "nordisk-fortroendemodell",
-      "url": "https://github.com/diggsweden/nordisk-fortroendemodell",
+      "repo": "nordisk-fortroendemodell-ledarkompassen",
+      "url": "https://github.com/diggsweden/nordisk-fortroendemodell-ledarkompassen",
       "score": null,
       "score_status": "missing_scorecard_data",
       "workflow_status": "missing_approved_workflow",
@@ -1166,5 +1166,5 @@
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-verifier-test-web/commit/7e9cfd79b931974dd645fafd169164e355c775f6"
     }
   ],
-  "imported_at": "2026-12-16T10:30:48Z"
+  "imported_at": "2026-12-16T11:30:47Z"
 }
