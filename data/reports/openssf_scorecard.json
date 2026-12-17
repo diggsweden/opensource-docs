@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T12:06:17Z",
+  "generated_at": "2026-12-17T13:04:39Z",
   "latest_scorecard_at": "2026-12-16T02:47:39Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "50048757492",
+    "workflow_run_id": "50059386760",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
     "markdown_report_path": "reporting/openssf-scorecard-report.md",
     "json_report_path": "reporting/openssf-scorecard-report.json",
-    "commit": "1a8014da3c7c68153c7df029dfa9770f6b83cfb0",
+    "commit": "10affb8cfed44d37dcbdf96516f4202a291a960b",
     "path": "reporting/openssf-scorecard-report.json",
     "report_path": "reporting/openssf-scorecard-report.json"
   },
   "summary": {
-    "total_repositories": 53,
+    "total_repositories": 52,
     "repositories_with_score": 28,
-    "repositories_without_score": 25,
+    "repositories_without_score": 24,
     "repositories_with_approved_workflow": 0,
-    "repositories_without_approved_workflow": 44,
+    "repositories_without_approved_workflow": 43,
     "repositories_with_unknown_workflow": 9,
     "average_score": 7.3,
     "lowest_score": 6,
@@ -356,28 +356,6 @@
       "org": "diggsweden",
       "repo": "forge-ci",
       "url": "https://github.com/diggsweden/forge-ci",
-      "score": null,
-      "score_status": "missing_scorecard_data",
-      "workflow_status": "missing_approved_workflow",
-      "status": "missing_scorecard_data",
-      "reason": "approved_scorecard_workflow_missing",
-      "date": null,
-      "commit": null,
-      "commit_short": null,
-      "commit_url": null,
-      "previous_score": null,
-      "previous_date": null,
-      "previous_commit": null,
-      "delta": null,
-      "details_url": null,
-      "report_url": null
-    },
-    {
-      "name": "diggsweden/forge-ci-blackbox-tests",
-      "platform": "github.com",
-      "org": "diggsweden",
-      "repo": "forge-ci-blackbox-tests",
-      "url": "https://github.com/diggsweden/forge-ci-blackbox-tests",
       "score": null,
       "score_status": "missing_scorecard_data",
       "workflow_status": "missing_approved_workflow",
@@ -1166,5 +1144,5 @@
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-verifier-test-web/commit/7e9cfd79b931974dd645fafd169164e355c775f6"
     }
   ],
-  "imported_at": "2026-12-17T12:31:54Z"
+  "imported_at": "2026-12-17T13:30:39Z"
 }
