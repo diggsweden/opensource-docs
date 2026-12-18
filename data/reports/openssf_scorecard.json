@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T20:05:11Z",
-  "latest_scorecard_at": "2026-12-16T02:47:39Z",
+  "generated_at": "2026-12-18T03:06:19Z",
+  "latest_scorecard_at": "2026-12-18T01:35:10Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "50145555993",
+    "workflow_run_id": "50214468287",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
     "markdown_report_path": "reporting/openssf-scorecard-report.md",
     "json_report_path": "reporting/openssf-scorecard-report.json",
-    "commit": "047716cfbdd5d49ec55c8e157525c80957af8b8b",
+    "commit": "a4de02ad98007286faca9688d49269b5eb5c9107",
     "path": "reporting/openssf-scorecard-report.json",
     "report_path": "reporting/openssf-scorecard-report.json"
   },
@@ -793,7 +793,7 @@
       "score_status": "available",
       "workflow_status": "missing_approved_workflow",
       "status": "available",
-      "date": "2026-12-14T15:33:36Z",
+      "date": "2026-12-18T01:35:10Z",
       "commit": "b142c77c9dab7391be15f438867598060cce48ae",
       "commit_short": "b142c77",
       "commit_url": "https://github.com/diggsweden/wallet-app-ios/commit/b142c77c9dab7391be15f438867598060cce48ae",
@@ -1144,5 +1144,5 @@
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-verifier-test-web/commit/7e9cfd79b931974dd645fafd169164e355c775f6"
     }
   ],
-  "imported_at": "2026-12-17T20:30:28Z"
+  "imported_at": "2026-12-18T03:30:50Z"
 }
