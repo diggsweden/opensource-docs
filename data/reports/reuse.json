@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T12:07:29Z",
+  "generated_at": "2026-12-18T13:05:10Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "50291802874",
+    "workflow_run_id": "50301021612",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "reuse",
     "json_report_path": "reporting/reuse-report.json",
-    "commit": "05d089bc2788a5684a578466844313f44b05cf24",
+    "commit": "b4c89721efa8f65e88ac9be0261ff2750661d788",
     "path": "reporting/reuse-report.json",
     "report_path": "reporting/reuse-report.json"
   },
@@ -151,7 +151,7 @@
       "repo": "dataportal-web",
       "url": "https://github.com/diggsweden/dataportal-web",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T10:40:50Z",
+      "pushed_at": "2026-12-18T12:09:58Z",
       "github_license": "BSD-2-Clause",
       "license_file_present": true,
       "licenses_dir_present": false,
@@ -273,7 +273,7 @@
       "repo": "digg-scorecard-monitor",
       "url": "https://github.com/diggsweden/digg-scorecard-monitor",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T11:07:15Z",
+      "pushed_at": "2026-12-18T12:09:28Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": false,
@@ -385,7 +385,7 @@
       "repo": "forge-ci",
       "url": "https://github.com/diggsweden/forge-ci",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T11:55:35Z",
+      "pushed_at": "2026-12-18T12:51:35Z",
       "github_license": null,
       "license_file_present": true,
       "licenses_dir_present": true,
@@ -687,7 +687,7 @@
       "repo": "opensource-docs",
       "url": "https://github.com/diggsweden/opensource-docs",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T11:30:46Z",
+      "pushed_at": "2026-12-18T12:33:05Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -746,7 +746,7 @@
       "repo": "rest-api-profil-lint-processor",
       "url": "https://github.com/diggsweden/rest-api-profil-lint-processor",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T09:05:37Z",
+      "pushed_at": "2026-12-18T12:50:13Z",
       "github_license": "EUPL-1.2",
       "license_file_present": true,
       "licenses_dir_present": true,
@@ -1105,7 +1105,7 @@
       "repo": "wallet-app-ios",
       "url": "https://github.com/diggsweden/wallet-app-ios",
       "default_branch": "main",
-      "pushed_at": "2026-12-17T23:45:19Z",
+      "pushed_at": "2026-12-18T13:02:53Z",
       "github_license": null,
       "license_file_present": false,
       "licenses_dir_present": true,
@@ -1549,5 +1549,5 @@
       "publiccode_license": null
     }
   ],
-  "imported_at": "2026-12-18T12:32:53Z"
+  "imported_at": "2026-12-18T13:30:52Z"
 }
