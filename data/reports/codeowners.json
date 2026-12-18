@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T09:06:44Z",
+  "generated_at": "2026-12-18T10:06:51Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "50262667838",
+    "workflow_run_id": "50272239778",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "codeowners",
     "json_report_path": "reporting/codeowners-report.json",
@@ -13,7 +13,7 @@
       "CODEOWNERS",
       "docs/CODEOWNERS"
     ],
-    "commit": "8618f2a0df5dffa0283215ace3ae0f13d2da46ce",
+    "commit": "b029c1eea49fabfef10ad4f2077ca2279dc503f6",
     "path": "reporting/codeowners-report.json",
     "report_path": "reporting/codeowners-report.json"
   },
@@ -105,7 +105,7 @@
       "repo": "dataportal-web",
       "url": "https://github.com/diggsweden/dataportal-web",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T08:30:42Z",
+      "pushed_at": "2026-12-18T09:44:17Z",
       "codeowners_present": false,
       "codeowners_status": "missing",
       "codeowners_path": null,
@@ -177,7 +177,7 @@
       "repo": "digg-scorecard-monitor",
       "url": "https://github.com/diggsweden/digg-scorecard-monitor",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T08:09:25Z",
+      "pushed_at": "2026-12-18T09:07:04Z",
       "codeowners_present": true,
       "codeowners_status": "present",
       "codeowners_path": "CODEOWNERS",
@@ -251,7 +251,7 @@
       "repo": "forge-ci",
       "url": "https://github.com/diggsweden/forge-ci",
       "default_branch": "main",
-      "pushed_at": "2026-12-17T20:12:48Z",
+      "pushed_at": "2026-12-18T09:16:39Z",
       "codeowners_present": false,
       "codeowners_status": "missing",
       "codeowners_path": null,
@@ -302,7 +302,7 @@
       "repo": "interoperable-specifications",
       "url": "https://github.com/diggsweden/interoperable-specifications",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T13:05:19Z",
+      "pushed_at": "2026-12-18T09:23:26Z",
       "codeowners_present": false,
       "codeowners_status": "missing",
       "codeowners_path": null,
@@ -429,7 +429,7 @@
       "repo": "opensource-docs",
       "url": "https://github.com/diggsweden/opensource-docs",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T08:30:40Z",
+      "pushed_at": "2026-12-18T09:31:08Z",
       "codeowners_present": true,
       "codeowners_status": "present",
       "codeowners_path": "CODEOWNERS",
@@ -465,7 +465,7 @@
       "repo": "rest-api-profil-lint-processor",
       "url": "https://github.com/diggsweden/rest-api-profil-lint-processor",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T09:04:06Z",
+      "pushed_at": "2026-12-18T09:05:37Z",
       "codeowners_present": true,
       "codeowners_status": "present",
       "codeowners_path": "CODEOWNERS",
@@ -912,7 +912,7 @@
       "repo": "wallet-utvecklarportal",
       "url": "https://github.com/diggsweden/wallet-utvecklarportal",
       "default_branch": "main",
-      "pushed_at": "2026-12-17T14:27:29Z",
+      "pushed_at": "2026-12-18T09:44:26Z",
       "codeowners_present": true,
       "codeowners_status": "present",
       "codeowners_path": "CODEOWNERS",
@@ -944,5 +944,5 @@
       ]
     }
   ],
-  "imported_at": "2026-12-18T09:30:51Z"
+  "imported_at": "2026-12-18T10:30:37Z"
 }
