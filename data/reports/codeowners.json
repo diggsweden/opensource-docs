@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:06:19Z",
+  "generated_at": "2026-12-19T18:06:54Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "50514771048",
+    "workflow_run_id": "50521177549",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "codeowners",
     "json_report_path": "reporting/codeowners-report.json",
@@ -13,7 +13,7 @@
       "CODEOWNERS",
       "docs/CODEOWNERS"
     ],
-    "commit": "da1a885a78ff4ed98e6832fe69225630339cf7b6",
+    "commit": "e5a002ba06c52e82ee04775cc59d16dffc584950",
     "path": "reporting/codeowners-report.json",
     "report_path": "reporting/codeowners-report.json"
   },
@@ -177,7 +177,7 @@
       "repo": "digg-scorecard-monitor",
       "url": "https://github.com/diggsweden/digg-scorecard-monitor",
       "default_branch": "main",
-      "pushed_at": "2026-12-19T16:06:36Z",
+      "pushed_at": "2026-12-19T17:06:47Z",
       "codeowners_present": true,
       "codeowners_status": "present",
       "codeowners_path": "CODEOWNERS",
@@ -429,7 +429,7 @@
       "repo": "opensource-docs",
       "url": "https://github.com/diggsweden/opensource-docs",
       "default_branch": "main",
-      "pushed_at": "2026-12-19T16:30:59Z",
+      "pushed_at": "2026-12-19T17:30:49Z",
       "codeowners_present": true,
       "codeowners_status": "present",
       "codeowners_path": "CODEOWNERS",
@@ -802,7 +802,7 @@
       "repo": "wallet-ecosystem",
       "url": "https://github.com/diggsweden/wallet-ecosystem",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T08:13:24Z",
+      "pushed_at": "2026-12-19T17:52:07Z",
       "codeowners_present": true,
       "codeowners_status": "present",
       "codeowners_path": "CODEOWNERS",
@@ -944,5 +944,5 @@
       ]
     }
   ],
-  "imported_at": "2026-12-19T17:30:34Z"
+  "imported_at": "2026-12-19T18:30:36Z"
 }
