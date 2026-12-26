@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T03:05:57Z",
+  "generated_at": "2026-12-26T07:05:21Z",
   "latest_scorecard_at": "2026-12-26T02:48:18Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "51887952037",
+    "workflow_run_id": "51913040519",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
     "markdown_report_path": "reporting/openssf-scorecard-report.md",
     "json_report_path": "reporting/openssf-scorecard-report.json",
-    "commit": "73fd9d4d3873b6cae05f1055bf71fc7ff0c38a29",
+    "commit": "311efc732eb5373f22c8b818c8c31d889fe30b21",
     "path": "reporting/openssf-scorecard-report.json",
     "report_path": "reporting/openssf-scorecard-report.json"
   },
@@ -84,10 +84,10 @@
       "commit": "ae1f79382c8f46d81ce4499d75d02ffe78f37be2",
       "commit_short": "ae1f793",
       "commit_url": "https://github.com/diggsweden/cose-lib/commit/ae1f79382c8f46d81ce4499d75d02ffe78f37be2",
-      "previous_score": 6.8,
-      "previous_date": "2026-12-12T01:47:56Z",
+      "previous_score": 6.6,
+      "previous_date": "2026-12-26T01:44:00Z",
       "previous_commit": "ae1f79382c8f46d81ce4499d75d02ffe78f37be2",
-      "delta": -0.2,
+      "delta": 0,
       "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/cose-lib/compare/ae1f79382c8f46d81ce4499d75d02ffe78f37be2/ae1f79382c8f46d81ce4499d75d02ffe78f37be2",
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/cose-lib/commit/ae1f79382c8f46d81ce4499d75d02ffe78f37be2"
     },
@@ -1144,5 +1144,5 @@
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-verifier-test-web/commit/7e9cfd79b931974dd645fafd169164e355c775f6"
     }
   ],
-  "imported_at": "2026-12-26T03:30:52Z"
+  "imported_at": "2026-12-26T07:30:59Z"
 }
